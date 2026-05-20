@@ -1,51 +1,39 @@
-"use client";
-
 import Image from "next/image";
 
 export default function Navbar() {
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 backdrop-blur-xl bg-slate-950/70 border-b border-white/10">
-      <div className="max-w-7xl mx-auto px-6 h-36 flex items-center justify-between">
-        <div className="flex items-center gap-4">
-          <Image
-            src="/logo.png"
-            alt="Oficina do Computador"
-            width={420}
-            height={160}
-            priority
-            style={{
-              width: "auto",
-              height: "auto",
-              maxHeight: "130px",
-            }}
-          />
-        </div>
+    <header className="fixed top-0 left-0 w-full z-50 backdrop-blur-xl bg-[#f7f3eb]/80 border-b border-[#d8cfc2]">
+      <div className="max-w-7xl mx-auto px-6 h-28 flex items-center justify-between">
+        <Image
+          src="/logo.png"
+          alt="Kaeté Botânica"
+          width={260}
+          height={120}
+          priority
+          style={{
+            width: "auto",
+            height: "auto",
+            maxHeight: "110px",
+          }}
+        />
 
-        <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-slate-200">
-          <a href="#servicos" className="hover:text-cyan-400 transition">
-            Serviços
+        <nav className="hidden md:flex items-center gap-10 text-[#2d2a26] font-medium">
+          <a href="#sobre" className="hover:text-[#c9743a] transition-all">
+            Sobre
           </a>
 
-          <a href="#corporativo" className="hover:text-cyan-400 transition">
-            Corporativo
+          <a href="#beneficios" className="hover:text-[#c9743a] transition-all">
+            Benefícios
           </a>
 
-          <a href="#automacao" className="hover:text-cyan-400 transition">
-            Automação IA
+          <a href="#produtos" className="hover:text-[#c9743a] transition-all">
+            Produtos
           </a>
 
-          <a href="#contato" className="hover:text-cyan-400 transition">
+          <a href="#contato" className="hover:text-[#c9743a] transition-all">
             Contato
           </a>
         </nav>
-
-        <a
-          href="https://wa.me/5585992402077"
-          target="_blank"
-          className="bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold px-6 py-3 rounded-2xl shadow-[0_0_30px_rgba(6,182,212,0.35)] transition-all duration-300 hover:scale-105"
-        >
-          WhatsApp
-        </a>
       </div>
     </header>
   );
