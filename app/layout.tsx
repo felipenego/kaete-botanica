@@ -2,26 +2,26 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Oficina do Computador | Soluções em Tecnologia",
+  title: "Kaeté Botânica",
   description:
-    "Suporte técnico, infraestrutura, automação e soluções em tecnologia para empresas e residências em Canindé e região.",
+    "Produtos naturais para autocuidado e bem-estar.",
 
   keywords: [
-    "suporte técnico",
-    "TI empresarial",
-    "informática Canindé",
-    "automação com IA",
-    "assistência técnica",
-    "redes",
-    "cloud",
+    "produtos naturais",
+    "autocuidado",
+    "bem-estar",
+    "plantas medicinais",
+    "cuidados com a pele",
+    "produtos orgânicos",
+    "saúde natural",
   ],
 
   openGraph: {
-    title: "Oficina do Computador",
+    title: "Kaeté Botânica",
     description:
-      "Tecnologia inteligente para empresas e residências.",
-    url: "https://oficina-do-computador.vercel.app",
-    siteName: "Oficina do Computador",
+      "Produtos naturais para autocuidado e bem-estar.",
+    url: "https://kaete-botanica.vercel.app",
+    siteName: "Kaeté Botânica",
     locale: "pt_BR",
     type: "website",
   },

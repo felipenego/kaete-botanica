@@ -1,13 +1,22 @@
+"use client";
+
+import { motion } from "framer-motion";
+
 export default function Hero() {
   return (
-    <section className="min-h-screen flex items-center bg-[#f7f3eb] pt-36 overflow-hidden">
+    <motion.section
+  initial={{ opacity: 0, y: 40 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 1 }}
+  className="min-h-screen flex items-center bg-[#f7f3eb] pt-36 overflow-hidden"
+>
       <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-20 items-center">
         <div>
           <span className="uppercase tracking-[0.3em] text-[#c9743a] text-sm font-semibold">
             Bem-estar • Natureza • Essência
           </span>
 
-          <h1 className="text-5xl md:text-7xl font-black leading-tight mt-8 text-[#2d2a26]">
+          <h1 className="text-6xl md:text-8xl font-black leading-tight mt-8 text-[#2d2a26]">
             O cuidado natural que conecta corpo,
             essência e equilíbrio.
           </h1>
@@ -58,15 +67,15 @@ export default function Hero() {
         </div>
 
         <div className="relative">
-          <div className="absolute inset-0 bg-[#c9743a]/20 blur-[120px] rounded-full"></div>
+          <div className="absolute inset-0 bg-[#c9743a]/20 blur-[140px] rounded-full scale-110"></div>
 
           <img
             src="/hero-botanica.png"
             alt="Kaeté Botânica"
-            className="relative z-10 rounded-[40px] shadow-2xl"
+            className="relative z-10 rounded-[50px] shadow-2xl object-cover hover:scale-[1.02] transition-all duration-700"
           />
         </div>
       </div>
-    </section>
+    </motion.section>
   );
 }
